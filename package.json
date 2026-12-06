@@ -1,0 +1,11 @@
+{
+  "name": "vibe-check-01",
+  "version": "1.0.0",
+  "description": "One funny, specific line naming the vibe this codebase gives off — entry for make.fun's Vibe Check bounty.",
+  "type": "module",
+  "license": "MIT",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
